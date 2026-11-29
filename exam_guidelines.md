@@ -22,10 +22,10 @@ Questo prototipo vera presentato in un esame orale di circa 20 mins.
 ### <a id="2"></a>Exam requirements 
 
 1. Il prototipo deve includere quanto segue: 
-    - un sito pubblico e/o un repository; 
-    - una descrizione dei dati e delle funzionalità; 
-    - la documentazione relativa alle varie parti del progetto; 
-    - un Identificatore di Oggetto Digitale (o DOI) fornito da Zenodo o da un altro servizio a vostra scelta.
+    - un repository GitHub con sito pubblico (Lezioni [03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), 09); 
+    - una descrizione dei dati e delle funzionalità (vedere [prototype requirements](#3)); 
+    - la documentazione relativa alle varie parti del progetto ([Lezione 03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html)); 
+    - un Identificatore di Oggetto Digitale (o DOI) fornito da Zenodo o da un altro servizio a vostra scelta (Lezione 14).
 2. Il prototipo può avere una portata limitata, ad esempio per quanto riguarda il numero di elementi o funzionalità incluse o il livello di rifinitura complessivo. Può anche essere più esteso, se lo desiderate.
 3. Se si opta per una portata più ridotta, sarà necessario includere anche una semplice roadmap che illustri come sarebbe la versione completa.
 
@@ -42,11 +42,11 @@ Oltre a quanto sopra, si applicano anche le seguenti disposizioni:
 I seguenti requisiti si applicano a tutti i prototipi, indipendentemente dal percorso/ambito scelto. Tutti questi aspetti saranno illustrati durante il corso.
 
 - Domanda di ricerca ([Lezione 2](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/02/20261112-anatomyproject.html));
-- Dati (in base al percorso scelto); nel caso usate dati vostri o non disponibili online le dovrette includere nel GitHub ([Lezione 6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html));
+- Dati (in base al percorso scelto); nel caso usate dati vostri o non disponibili online le dovrette includere in qualche modo nel GitHub repository ([Lezione 6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html));
 - Modello di dati in formatto diagramma E/R ([Lezione 6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html));
-- Tabella di dati; questa tabella è il vostro database per il percorso scelto, viene creata secondo il vostro modello, e quindi include i metadati che avete creato; viene puoi combinata con la tabella del template scelto per la sua versione finale (Lezioni [6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html), 8);
-- Tabella dei metadati; questa tabella è il vostro schema, spiega come funziona la vostra tabella di dati, le relative regole e, se del caso, la sua corrispondenza con gli schemi esistenti (Lezioni [5](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/05/20261119-metadata.html), [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), 8)
-- Collegamento ad almeno una authority source come Wikidata, VIAF, AAT ecc. (Lezioni [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), 8)
+- Tabella dei metadati; questa tabella è il vostro schema, spiega come funziona la vostra tabella di dati, le relative regole e, dove necessario, corrispondenza tra i vostri campi di metadata con gli schemi esistenti (Lezioni [5](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/05/20261119-metadata.html), [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html))
+- Tabella di dati; questa tabella è il vostro database per il percorso scelto, viene creata secondo il vostro modello, e quindi include i metadati che avete creato; viene puoi combinata con la tabella del template scelto per la sua versione finale (Lezioni [6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html));
+- Collegamento ad almeno una authority source come Wikidata, VIAF, AAT ecc. (Lezioni [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html))
 - Licenza, panoramica dei diritti e mini piano di gestione dei dati (Lezione 9)
 - File README, documentazione (worklog), GenAI doc (Lezioni [3](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), [4](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/04/20261116-search-lit.html), 14)
 - DOI Zenodo (Lezione 14)
