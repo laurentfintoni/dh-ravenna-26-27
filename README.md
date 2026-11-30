@@ -11,8 +11,11 @@ This repository contains the lesson files for the course, alongside support mate
 * [Virtuale](https://virtuale.unibo.it/course/view.php?id=86025)
 * [Date e orari](https://virtuale.unibo.it/course/view.php?id=86025)
 * [Bibliography](/DH_ravenna/bibliography_26_27.md)
+* [Mapping template](https://github.com/laurentfintoni/dh-ravenna-map-template)
+* [Text analysis template](https://github.com/laurentfintoni/dh-ravenna-text-template)
+* [Collection template (CollectionBuilder)](https://github.com/CollectionBuilder/collectionbuilder-gh)
 
-## Programme overview (updated 17/11/26)
+## Programme overview (updated 30/11/26)
 
 #### Part 1: Finding
 
@@ -31,7 +34,7 @@ This repository contains the lesson files for the course, alongside support mate
 | 06 ✅ | Modelling & Databases | Data modelling, E/R, Relational Model, Spreadsheet databases | Modelling, flat to relational | 23/11 |
 | 07 ✅ | Authorities & Linked Open Data | Authority Controls, LOD, Graphs, Wikidata | Wikidata, tags to terms | 26/11 |
 | 08 ✅ | Workshop | Data Cleaning principles, theory | OpenRefine workshop | 27/11 |
-| 09 | Managing Data | Planning, rights, ethics | Project demos, DMP | 30/11 |
+| 09 | Managing Data | Planning, rights, ethics | Project demos, DMP, rights table | 30/11 |
 
 
 #### Part 3: Analyzing, Presenting
