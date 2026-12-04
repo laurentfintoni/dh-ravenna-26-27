@@ -34,24 +34,24 @@ This repository contains the lesson files for the course, alongside support mate
 | 06 ✅ | Modelling & Databases | Data modelling, E/R, Relational Model, Spreadsheet databases | Modelling, flat to relational | 23/11 |
 | 07 ✅ | Authorities & Linked Open Data | Authority Controls, LOD, Graphs, Wikidata | Wikidata, tags to terms | 26/11 |
 | 08 ✅ | Workshop | Data Cleaning principles, theory | OpenRefine workshop | 27/11 |
-| 09 | Managing Data | Planning, rights, ethics | Project demos, DMP, rights table | 30/11 |
+| 09 ✅ | Managing Data | Planning, rights, ethics | Project demos, DMP, rights table | 30/11 |
 
 
 #### Part 3: Analyzing, Presenting
 
 | Lezione | Titolo | Teoria | Pratica | Data |
 | ------- | ------ | ------ | ------- | ---- |
-| 10 | Working w/ Text | Analysis, Encoding, Transcription | Text tools | 03/12 |
+| 10 ✅ | Working w/ Text | Analysis, Encoding, Transcription | Text tools | 03/12 |
 | 11 | Maps & Space | GIS, Geocoding | Mapping tools | 04/12 |
 | 12 | Collections & Prototyping | Interface, Data Mgmt | Collection tools | 10/12 |
-| 13 | Visualization | IIIF, 3D, Data Viz | IIIF, RAWGraphs | 11/12 |
+| 13 | Using Templates | How to work with templates | GitHub, Markdown, CSV | 11/12 |
 
 #### Part 4: Sharing
 
 | Lezione | Titolo | Teoria | Pratica | Data |
 | ------- | ------ | ------ | ------- | ---- |
 | 14 | Open Science | FAIR, CARE, PIDs, Sustainability | README, Zenodo | 14/12 |
-| 15 | Workshop | Evaluation, Sharing | Project demos, questions, feedback | 17/12 |
+| 15 | Project Recap (online) | How everything fits together | Feedback, questions | 17/12 |
 
 ## GenAI Disclosure
 
