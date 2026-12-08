@@ -22,20 +22,20 @@ Questo prototipo vera presentato in un esame orale di circa 20 mins.
 ### <a id="2"></a>Exam requirements 
 
 1. Il prototipo deve includere quanto segue: 
-    - un repository GitHub con sito pubblico (Lezioni [03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), 09); 
+    - un repository GitHub con sito pubblico (Lezioni [03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), [09](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/09/20261130-planning.html)); 
     - una descrizione dei dati e delle funzionalità (vedere [prototype requirements](#3)); 
-    - la documentazione relativa alle varie parti del progetto ([Lezione 03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html)); 
-    - un Identificatore di Oggetto Digitale (o DOI) fornito da Zenodo o da un altro servizio a vostra scelta (Lezione 14).
+    - la documentazione relativa alle varie parti del progetto (Lezioni [03](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), 15); 
+    - un Identificatore di Oggetto Digitale (o DOI) fornito da Zenodo (Lezione 14).
 2. Il prototipo può avere una portata limitata, ad esempio per quanto riguarda il numero di elementi o funzionalità incluse o il livello di rifinitura complessivo. Può anche essere più esteso, se lo desiderate.
-3. Se si opta per una portata più ridotta, sarà necessario includere anche una semplice roadmap che illustri come sarebbe la versione completa.
+
 
 Oltre a quanto sopra, si applicano anche le seguenti disposizioni:
-- Il progetto è concepito per essere realizzato in gruppo, ma ciò dipenderà dal numero di partecipanti al corso. Idealmente, i gruppi dovrebbero includere studenti provenienti dai diversi corsi.
+- Il progetto è concepito per essere realizzato in gruppo, ma ciò dipenderà dal numero di partecipanti al corso. Idealmente, i gruppi dovrebbero includere studenti provenienti dai diversi corsi. 
 - Gli studenti non frequentanti possono presentare il lavoro individualmente o in gruppo. Saranno ammessi anche gli studenti frequentanti che presentino una motivazione valida per non lavorare in gruppo.
-- Il numero minimo di elementi/oggeti da includere nel prototipo (ad esempio 10 immagini, 5 testi, ecc.) sarà confermato entro la fine del corso.
-- La scelta dei dati per il prototipo è libera; durante la lezione 4 verrà presentato un elenco di possibili fonti. Se avete accesso a dati tramite lavoro o altri corsi e volete usarli siete benvenuti farlo. 
+- Il numero minimo di oggetti da includere nel prototipo è quello indicato nelle raccomandazioni delle lezioni 10-13 (in cui ogni percorso è spiegato in dettaglio).
+- La scelta dei dati per il prototipo è libera; durante la [lezione 4](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/04/20261116-search-lit.html) è stato presentato un elenco di possibili fonti. Se avete accesso a dati tramite lavoro o altri corsi e volete usarli siete benvenuti farlo. 
 - L’uso o il non uso dell’IA generativa (GenAI) e dei modelli di linguaggio di grandi dimensioni (LLM) viene deciso a livello di gruppo (se si lavora in gruppo). Il non utilizzo della GenAI può farvi guadagnare fino a 2 extra punti  sul voto finale, mentre l’uso della GenAI fino a 1 punto bonus. Per tutti i dettagli, consultare la sezione dedicata alle linee guida sulla GenAI.
-- Le date degli esami saranno pubblicate su Virtuale dopo l’ultima lezione. È necessario inviarmi via e-mail il sito web e/o il repository del proprio progetto almeno un giorno prima della data dell’esame.
+- Le date degli esami saranno pubblicate su Virtuale fine Dicembre 2026. È necessario inviarmi via e-mail il repository del proprio progetto **almeno 24h** prima della data dell’esame.
 
 ## <a id="3"></a>Prototype requirements
 
@@ -47,7 +47,7 @@ I seguenti requisiti si applicano a tutti i prototipi, indipendentemente dal per
 - Tabella dei metadati; questa tabella è il vostro schema, spiega come funziona la vostra tabella di dati, le relative regole e, dove necessario, corrispondenza tra i vostri campi di metadata con gli schemi esistenti (Lezioni [5](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/05/20261119-metadata.html), [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html))
 - Tabella di dati; questa tabella è il vostro database per il percorso scelto, viene creata secondo il vostro modello, e quindi include i metadati che avete creato; viene puoi combinata con la tabella del template scelto per la sua versione finale (Lezioni [6](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/06/20261123-modelling.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html));
 - Collegamento ad almeno una authority source come Wikidata, VIAF, AAT ecc. (Lezioni [7](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/07/20261126-lod.html), [8](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/08/20261127-workshop02.html))
-- Licenza, panoramica dei diritti e mini piano di gestione dei dati (Lezione 9)
+- Licenza, panoramica dei diritti e mini piano di gestione dei dati ([Lezione 09](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/09/20261130-planning.html))
 - File README, documentazione (worklog), GenAI doc (Lezioni [3](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/03/20261113-workshop01.html), [4](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/04/20261116-search-lit.html), 14)
 - DOI Zenodo (Lezione 14)
 
@@ -61,23 +61,23 @@ NB: ciascun percorso puo includere elementi di un altro!
 
 ### Map (visualisation)
 
-Ciò comporta la presentazione di dati dal punto di vista spaziale, rivelando informazioni contenute nei dati visivamente e utilizzando un sistema cartografico come Leafleft, StoryMapJS o Allmaps. 
+Ciò comporta la presentazione di dati dal punto di vista spaziale, rivelando informazioni contenute nei dati visivamente e utilizzando un sistema cartografico basato su Leaflet (Allmaps opzionale per mappe storiche). 
 
-_Altri elementi utilizzabili_: linee temporali; tags.
+➡️ [Mapping template](https://github.com/laurentfintoni/dh-ravenna-map-template)
 
 ### Collection (documenting)
 
-Ciò comporta la creazione di una raccolta di oggeti (libri, lettere, opera d'arte, ecc.) organizzati secondo una logica specifica (domanda di ricerca) e la loro presentazione tramite un sistema di raccolta digitale come CollectionBuilder.
+Ciò comporta la creazione di una raccolta di oggeti (libri, lettere, opera d'arte, ecc.) organizzati secondo una logica specifica (domanda di ricerca) e la loro presentazione tramite un sistema di raccolta digitale usando CollectionBuilder (mostra digitale).
 
-_Altri elementi utilizzabili_: infografiche; linee temporali; tags. 
+➡️ [Collection template (CollectionBuilder)](https://github.com/CollectionBuilder/collectionbuilder-gh)
 
 ### Text (analysis)
 
-Ciò comporta la creazione di un piccolo corpus di testi su cui effettuare alcune analisi di base, utilizzando strumenti come Voyant per creare visualizzazioni che evidenziano i pattern presenti nel testo, e presentare i risultati in un breve saggio o tramite visualizzazione narrativa.
+Ciò comporta la creazione di un piccolo corpus di testi su cui effettuare alcune analisi di base, utilizzando Voyant per creare visualizzazioni che evidenziano i pattern presenti nel testo, e presentare i risultati in un breve saggio o tramite visualizzazione narrativa.
 
-_Altri elementi utilizzabili_: linee temporali; storytelling. 
+➡️ [Text analysis template](https://github.com/laurentfintoni/dh-ravenna-text-template)
 
-Ogni percorso prevede una serie di strumenti comuni. Tutti gli strumenti e le competenze necessari per ciascun percorso saranno illustrati durante il corse e ci sarà una sessione dedicata a ciascun percorso nelle lezioni 10 (testo), 11 (mappa) e 12 (raccolta).
+Ogni percorso prevede una serie di strumenti comuni. Tutti gli strumenti e le competenze necessari per ciascun percorso saranno illustrati durante il corse e ci sarà una sessione dedicata a ciascun percorso nelle lezioni [10](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/10/20261203-text.html) (text), [11](https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/11/20261204-maps.html) (map) e 12 (collection).
 
 ## <a id="5"></a>What are the data sources for the prototype? 
 
