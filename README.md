@@ -43,8 +43,8 @@ This repository contains the lesson files for the course, alongside support mate
 | ------- | ------ | ------ | ------- | ---- |
 | 10 ✅ | Working w/ Text | Analysis, Encoding, Transcription | Text tools | 03/12 |
 | 11 ✅ | Maps & Space | GIS, Geocoding | Mapping tools | 04/12 |
-| 12 | Collections & Prototyping | Collections as data, Interface, Data Mgmt | Collection tools | 10/12 |
-| 13 | Using Templates | How to work with templates | GitHub, Markdown, CSV | 11/12 |
+| 12 ✅ | Collections & Prototyping | Collections as data, Interface, Minimal computing | Collection tools | 10/12 |
+| 13 | Using Templates | How to work with templates | GitHub, Markdown, CSV, config files | 11/12 |
 
 #### Part 4: Sharing
 
