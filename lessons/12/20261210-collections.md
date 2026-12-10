@@ -351,7 +351,7 @@ Nella <a href="https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/11/2026
 
 * ➡️ Questa tabella dei dati viene combinata con i requisiti dei templates per creare il database finale, che viene utilizzato per costruire il sito web (prototipo).
 
-* ➡️ Per il percorso testuale, questo database non ha un impatto reale sul sito; ciò che conta è invece il modo in cui lo si utilizza tramite l’analisi testuale. Per il percorso mapping, invece, il database controlla sia la storia che la mappa.
+* ➡️ Per il percorso testuale, questo database non ha un impatto reale sul sito; ciò che conta è invece il modo in cui i dati sono utilizzati tramite l’analisi testuale. Per il percorso mapping, invece, il database controlla sia la storia che la mappa.
 
 * 🆕 Per il percorso collezione, il database controlla quasi tutto ciò che è presente sul sito.
 
@@ -471,15 +471,15 @@ E ovviamente tutti gli altri requisiti indicati nelle <a href="https://github.co
 
 ### Using the template
 
-Il percorso collezione utilizza il <a href="https://github.com/CollectionBuilder/collectionbuilder-gh" target="_blank">template CollectionBuilder-GH</a> così com'è. L'installazione è la stessa descritta nella <a href="https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/09/20261130-pratica.html" target="_blank">lezione 09</a>. La <a href="https://collectionbuilder.github.io/cb-docs/" target="_blank">documentazione</a> di CollectionBuilder copre tutto. Ricordatevi che state utilizzando il template GH (non quello SHEETS o CSV).
+Il percorso collezione utilizza il <a href="https://github.com/CollectionBuilder/collectionbuilder-gh" target="_blank">template CollectionBuilder-GH</a> così com'è. L'installazione è la stessa descritta nella <a href="https://laurentfintoni.github.io/dh-ravenna-26-27/lessons/09/20261130-pratica.html" target="_blank">lezione 09</a>. La <a href="https://collectionbuilder.github.io/cb-docs/" target="_blank">documentazione</a> di CollectionBuilder copre tutto. Ricordatevi che **state utilizzando il template GH (non quello SHEETS o CSV)**.
 
 Alcuni aspetti specifici da tenere a mente:
 - il vostro file CSV va inserito nella cartella `_data/`, e il suo nome va specificato nel file `_config.yml` (`metadata: my-file-name`, senza `.csv`).
 - le immagini vanno inserite nella cartella `objects/`.
-- i vosrti metadati vengono visualizzati tramite i diversi file di configurazione presenti in `_data/`.
+- i vostri metadati vengono visualizzati tramite i diversi file di configurazione presenti in `_data/`.
 - La vostra documentazione va inserita in `pages/about.md` (e in `README.md`).
 
-Esamineremo alcuni di questi aspetti oggi e poi di nuovo nelle lezioni 13 e 15.
+Esamineremo alcuni di questi aspetti oggi e poi di nuovo nelle lezioni 13 e 14.
 
 ---
 
